@@ -27,7 +27,7 @@
 
 I'm a biologist finishing an MSc in Bioinformatics at the University of A Coruña. During my degree, what I enjoyed most was everything related to data: statistics, cleaning and normalising data, working with Excel and finding insights. My undergraduate thesis focused on turning images into numerical data, and that is what led me to the MSc.
 
-I'm currently a Machine Learning & Genomics Intern at Gradiant, applying AI foundation models to genomic data.
+I'm currently a Machine Learning & Genomics Intern at Gradiant, applying AI models to genomic data.
 
 I work mainly with Python and SQL. My projects cover SQL analysis of clinical trials, predicting drug activity and classifying medical images, and my master's thesis (in progress) is an information system on US packaged foods built on a relational database, SQL and Power BI.
 
